@@ -129,7 +129,7 @@ async function update(req, res) {
                 }
             });
 
-            await komik.setGenre(genres);
+            await komik.setGenres(genres);
         }
 
         const result = await Komik.findByPk(id, {
@@ -140,7 +140,7 @@ async function update(req, res) {
                 },
                 {
                     model: Genre,
-                    as: "genre",
+                    as: "genres",
                     through: {
                         attributes: []
                     }
